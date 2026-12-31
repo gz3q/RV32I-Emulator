@@ -38,5 +38,5 @@ int main() {
   uint32_t instruction = (uint32_t)strtoul(hex, NULL, 16);
   printf("Instruction: 0x%08X\n", instruction);
 
-  opcode_manager(instruction);
+  print_instruction(decode(instruction));
 }
