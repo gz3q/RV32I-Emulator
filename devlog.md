@@ -8,3 +8,9 @@ Over the past few days, I’ve been reading through the [RISC-V unprivileged ISA
 
 **Next step:** Split the current implementation into two parts; one for the core logic and one for printing (the decoder output).
 
+**29-31 December 2026**
+
+The decoder works for R-type and I-type, SBUJ-type instructions are easy to implement and will be implemented later.
+
+**Next step:** Work on the guest memory & the run loop.
+
