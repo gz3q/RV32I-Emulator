@@ -14,3 +14,8 @@ The decoder works for R-type and I-type, SBUJ-type instructions are easy to impl
 
 **Next step:** Work on the guest memory & the run loop.
 
+**1 January 2027**
+
+Happy new years! Still got more work to do, but wanted to update. The guest memory is done. its skeletal, but should work, once we put it through more tests.
+
+**Next step**: Run Loop, test cases for SBUJ-type instructions and misc bug fixes
